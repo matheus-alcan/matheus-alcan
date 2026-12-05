@@ -47,9 +47,10 @@ Aprendo rápido e gosto de entender o problema antes de escrever a primeira linh
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-alc%C3%A2ntara-b93812234/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusalcantara.pereira01@gmail.com)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0078D4?style=for-the-badge&logoColor=white)](https://matheus-alcan.github.io/portfolio/)
 
 <details>
-<summary>English version</summary>
+<summary><img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US"> English</summary>
 
 <br>
 

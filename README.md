@@ -50,7 +50,7 @@ Aprendo rápido e gosto de entender o problema antes de escrever a primeira linh
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0078D4?style=for-the-badge&logoColor=white)](https://matheus-alcan.github.io/portfolio/)
 
 <details>
-<summary><img src="https://flagcdn.com/20x15/us.png" width="20" height="15" alt="US"> English</summary>
+<summary><img src="https://flagcdn.com/us.svg" width="22" alt="US"> English</summary>
 
 <br>
 

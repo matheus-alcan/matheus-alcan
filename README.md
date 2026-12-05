@@ -9,7 +9,8 @@
 <div>
     <p align="center"> Sou estudante de Ciência da Computação e trabalho como Assistente de Planejamento (BI). No dia a dia, desenvolvo queries SQL e automações com Power Query que eliminam tarefas manuais e apoiam decisões com dados.
 
-Aprendo rápido e gosto de entender o problema antes de escrever a primeira linha de código. Hoje estou evoluindo em Python e C#,                        e busco um estágio em desenvolvimento de software ou dados. </p>
+Aprendo rápido e gosto de entender o problema antes de escrever a primeira linha de código. Hoje estou evoluindo em Python e C#, e busco 
+um estágio em desenvolvimento de software ou dados. </p>
 </div>
 
 # 
